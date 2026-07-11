@@ -1,0 +1,15 @@
+{
+  "name": "patrol_route",
+  "description": "沿预设路径巡逻，依次经过多个地点",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "waypoints": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "途经地点名称列表，如 ['A教室门口', '走廊拐角', 'B教室门口']"
+      }
+    },
+    "required": ["waypoints"]
+  }
+}

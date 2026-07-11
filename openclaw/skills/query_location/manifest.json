@@ -1,0 +1,22 @@
+{
+  "name": "query_location",
+  "description": "根据地点名称查询对应的地图坐标（x, y, theta）",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "location_name": {
+        "type": "string",
+        "description": "地点名称，如 'A教室门口'、'B教室门口'"
+      }
+    },
+    "required": ["location_name"]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "x": { "type": "number", "description": "x坐标（米）" },
+      "y": { "type": "number", "description": "y坐标（米）" },
+      "theta": { "type": "number", "description": "朝向角度（弧度）" }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "go_home",
+  "description": "控制机器人返回起点位置（一键回家）",
+  "input_schema": {
+    "type": "object",
+    "properties": {}
+  }
+}
