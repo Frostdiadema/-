@@ -1,0 +1,4 @@
+# OpenClaw 项目依赖
+# 安装: pip install -r requirements.txt
+
+pyyaml>=6.0
