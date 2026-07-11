@@ -1,0 +1,17 @@
+# config.toml
+# OpenClaw 配置文件模板
+
+[models]
+default = "deepseek"
+
+[models.providers.deepseek]
+baseUrl = "https://api.deepseek.com/v1"
+model = "deepseek-chat"
+# apiKey 通过环境变量设置，不要硬编码
+
+[gateway]
+mode = "local"
+port = 18789
+
+[skills]
+enabled = ["query_location", "go_home", "patrol_route"]
